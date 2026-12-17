@@ -24,9 +24,47 @@ public class backpack {
       this.isFull = isFull;
    }
    
+   public void buyLaptop(boolean isFull) {
+      isFull = true;
+   }
    
+   public int getAddress() {
+      return returnAddress;
+   }
    
-   public static void main(String[] args) {
-    
+   public int getSnacks() {
+      return numberOfSnacks;
+   }
+   
+   public boolean getFull() {
+      return isFull;
+   }
+   
+   public String getLunch() {
+      return typeOfLunch;
+   }
+   
+   public String snackName() {
+      return snackName;
+   }
+   
+   public void setAddress(int returnAddress) {
+      this.returnAddress = returnAddress;
+   {
+   
+   public void setSnacks(int numberOfSnacks) {
+      this.numberOfSnacks = numberOfSnacks;
+   }
+   
+   public void setFull(boolean isFull) {
+      this.isFull = isFull;
+   }
+   
+   public void setLunch(String typeOfLunch) {
+      this.typeOfLunch = typeOfLunch;
+   }
+   
+   public void setSnackName(String snackName) {
+      this.snackName = snackName;
    }
 }
