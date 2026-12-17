@@ -4,7 +4,7 @@ public class backpack {
    private int numberOfSnacks;
    private String typeOfLunch;
    private String snackName;
-   private notebook notebook;
+   //private notebook notebook;
    private boolean isFull;
    
    public backpack() {
@@ -50,7 +50,7 @@ public class backpack {
    
    public void setAddress(int returnAddress) {
       this.returnAddress = returnAddress;
-   {
+   }
    
    public void setSnacks(int numberOfSnacks) {
       this.numberOfSnacks = numberOfSnacks;
